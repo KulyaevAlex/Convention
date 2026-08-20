@@ -1,0 +1,16 @@
+```java
+public class student_calculator { // некорректное название класса (испр. StudentCalculator)
+                                    // отсутствовал пробел между строкой наименования класса и константой
+    public static final double pi = 3.14; // некорректное наименование константы (испр. PI)
+
+    public static double CalculateCircleArea(double R) { // некорректное название метода и переменной параметра метода (испр. calculateCircleArea и radius)
+        double S = pi * R * R; // некорректное наименование переменной (испр. area)
+        boolean result = true; // переменная result неиспользуется
+        return S;
+    }
+
+    public static void main(String[] args) {
+        double MyRadius = 5; // некорректное наименование переменной (испр. myRadius)
+        System.out.println(CalculateCircleArea(MyRadius));
+    }
+}
